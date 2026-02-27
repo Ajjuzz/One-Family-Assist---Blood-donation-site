@@ -31,7 +31,6 @@ The objective of this project is to reduce response time in critical situations 
 
 ### Backend
 - Django (Python)
-- Django ORM
 
 ### Database
 - SQLite (Default Django Database)
