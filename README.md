@@ -100,47 +100,11 @@ http://127.0.0.1:8000/
 
 ---
 
-## Project Structure
-
-```
-onefamily-assist/
-│
-├── manage.py
-├── db.sqlite3
-├── requirements.txt
-│
-├── onefamily_assist/
-│   ├── settings.py
-│   ├── urls.py
-│
-├── donor_app/
-│   ├── models.py
-│   ├── views.py
-│   ├── urls.py
-│   ├── templates/
-│   ├── static/
-│
-└── README.md
-```
-
----
-
 ## Security Features
 
 - CSRF Protection (Django default)
 - Form validation
 - Password hashing via Django Authentication System
-
----
-
-## Future Improvements
-
-- Email notifications for urgent blood requests
-- SMS integration
-- Deployment on AWS / Azure
-- REST API integration
-- PostgreSQL database
-- Role-based access control
 
 ---
 
