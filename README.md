@@ -52,7 +52,7 @@ The objective of this project is to reduce response time in critical situations 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/onefamily-assist.git
+git clone https://github.com/Ajith-Manoharan/onefamily-assist.git
 cd onefamily-assist
 ```
 
